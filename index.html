@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemang Mishra | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Hemang Mishra</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hi, I'm Hemang Mishra</h1>
+    <p>1st-Year B.Tech CSE Student at KIET Deemed to be University</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <p>
+      I am a first-year Computer Science and Engineering undergraduate passionate about 
+      software development, problem-solving in C++, and cloud deployment on AWS. 
+      Outside of coding, I practice wildlife and landscape photography and 3D CAD modeling.
+    </p>
+  </section>
+
+  <section id="skills" class="container">
+    <h2>Skills & Education</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Programming & Web</h3>
+        <p>C++, Data Structures Basics, HTML5, CSS3, JavaScript</p>
+      </div>
+      <div class="card">
+        <h3>Cloud & Tools</h3>
+        <p>Amazon EC2, Linux, Nginx, Git & GitHub, Autodesk Fusion, VS Code</p>
+      </div>
+      <div class="card">
+        <h3>Education</h3>
+        <p><strong>B.Tech in CSE</strong><br />KIET Deemed to be University (2026–2030)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AWS EC2 Portfolio Hosting</h3>
+        <p>Static personal portfolio built with HTML, CSS, and JS, deployed on an Ubuntu Linux EC2 instance using Nginx.</p>
+      </div>
+      <div class="card">
+        <h3>Krishi Mind AI</h3>
+        <p>AI-powered mobile application designed to assist with agricultural insights and queries.</p>
+      </div>
+      <div class="card">
+        <h3>C++ Console Algorithms</h3>
+        <p>Collection of structured C++ programs covering pointers, arrays, and mathematical algorithms.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formFeedback" class="feedback"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Hemang Mishra | Hosted on Amazon EC2</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
